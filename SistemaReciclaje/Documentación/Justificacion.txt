@@ -1,0 +1,19 @@
+﻿Justificación del enunciado elegido
+
+Seleccione el Sistema de Gestión de Reciclaje porque permite aplicar de manera directa los conceptos 
+desarrollados durante el curso mediante una solución que también tiene un beneficio ambiental.
+
+El sistema permite registrar diferentes tipos de materiales reciclables y controlar la cantidad de material reciclado por cada usuario.
+Además, utiliza un sistema de puntos y recompensas para incentivar la participación de las personas en 
+actividades de reciclaje.
+
+Elegí este escenario sobre la Plataforma de Monitoreo Ambiental y el Sistema de Gestión Energética 
+porque el reciclaje puede implementarse de manera práctica dentro de una comunidad y permite que cada 
+usuario participe directamente en la reducción de residuos.
+
+La aplicación puede ayudar a llevar un control de los materiales recuperados y generar estadísticas que 
+permitan conocer cuánto se está reciclando. Esto facilita identificar la participación de los usuarios
+y promueve hábitos relacionados con una mejor gestión de los residuos.
+
+El sistema busca aportar a la sostenibilidad mediante la reducción de residuos que podrían 
+terminar en vertederos y mediante la promoción de la reutilización y el reciclaje de materiales.

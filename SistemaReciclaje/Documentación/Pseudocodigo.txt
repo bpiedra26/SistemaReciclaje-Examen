@@ -1,0 +1,117 @@
+﻿INICIO
+
+    Mostrar pantalla de inicio de sesión
+
+    Leer correo
+    Leer clave
+
+    SI correo está vacío O clave está vacía ENTONCES
+        Mostrar "Debe ingresar el correo y la clave"
+    SINO
+        Buscar usuario mediante SP_ValidarLogin
+
+        SI usuario existe ENTONCES
+            Guardar UsuarioID, Nombre y Puntos en sesión
+            Mostrar menú principal
+        SINO
+            Mostrar "Correo o clave incorrectos"
+        FIN SI
+    FIN SI
+
+
+    MIENTRAS usuario tenga sesión iniciada HACER
+
+        Mostrar opciones:
+            1. Materiales reciclables
+            2. Registrar reciclaje
+            3. Recompensas
+            4. Estadísticas
+
+
+        SI usuario selecciona Materiales ENTONCES
+
+            Mostrar materiales registrados
+
+            Permitir:
+                Guardar
+                Consultar
+                Actualizar
+                Eliminar
+
+        FIN SI
+
+
+        SI usuario selecciona Registrar reciclaje ENTONCES
+
+            Mostrar materiales disponibles
+
+            Leer material
+            Leer cantidad de kilogramos
+
+            SI cantidad <= 0 ENTONCES
+                Mostrar "Debe ingresar una cantidad válida"
+            SINO
+
+                Obtener UsuarioID de la sesión
+                Obtener puntos por kilogramo del material
+
+                puntosGanados =
+                    cantidadKg * puntosPorKg
+
+                Registrar:
+                    UsuarioID
+                    MaterialID
+                    CantidadKg
+                    Fecha
+
+                Sumar puntosGanados a los puntos del usuario
+
+                Mostrar "Reciclaje registrado correctamente"
+                Mostrar puntos actuales
+
+            FIN SI
+
+        FIN SI
+
+
+        SI usuario selecciona Recompensas ENTONCES
+
+            Mostrar recompensas disponibles
+            Mostrar puntos actuales
+
+            Leer recompensa seleccionada
+
+            SI puntosUsuario >= puntosNecesarios ENTONCES
+
+                puntosUsuario =
+                    puntosUsuario - puntosNecesarios
+
+                Actualizar puntos del usuario
+
+                Mostrar "Recompensa canjeada correctamente"
+
+            SINO
+
+                Mostrar
+                "No tiene suficientes puntos para esta recompensa"
+
+            FIN SI
+
+        FIN SI
+
+
+        SI usuario selecciona Estadísticas ENTONCES
+
+            Sumar kilogramos reciclados por cada usuario
+
+            Agrupar resultados por usuario
+
+            Ordenar de mayor a menor
+
+            Mostrar estadísticas
+
+        FIN SI
+
+    FIN MIENTRAS
+
+FIN
